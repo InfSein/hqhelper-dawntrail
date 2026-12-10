@@ -25,6 +25,7 @@ const hiddenAnnouncements = ref<AnnouncementId[]>([])
 interface Announcement {
   id: AnnouncementId,
   hidden?: boolean
+  closable: boolean
   type?: 'info' | 'success' | 'warning' | 'error'
   title: string
   content: string[]
@@ -35,13 +36,28 @@ interface Announcement {
 }
 enum AnnouncementId {
   dawntrailEnd = 1,
+  siteDeprecated,
 }
 
 const announcements = computed(() : Announcement[] => {
   return [
     {
+      id: AnnouncementId.siteDeprecated,
+      type: 'warning',
+      closable: false,
+      title: t('announcement.title.title_2'),
+      content: [
+        t('announcement.content.content_2_1'),
+        t('announcement.content.content_2_2'),
+      ],
+      actions: [
+        { label: t('announcement.action.goto_new_domain'), onClick: () => visitUrl('https://hqhelper.com') },
+      ]
+    },
+    {
       id: AnnouncementId.dawntrailEnd,
       type: 'success',
+      closable: true,
       title: t('announcement.title.title_1'),
       content: [
         t('announcement.content.content_1_1'),
@@ -113,7 +129,7 @@ const handleIgnoreAnnouncement = async (aid: AnnouncementId) => {
           >
             {{ action.label }}
           </n-button>
-          <n-button quaternary type="error" size="small" @click="handleIgnoreAnnouncement(announcement.id)">
+          <n-button v-if="announcement.closable" quaternary type="error" size="small" @click="handleIgnoreAnnouncement(announcement.id)">
             {{ t('announcement.action.ignore') }}
           </n-button>
         </div>

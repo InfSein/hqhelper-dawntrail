@@ -32,20 +32,24 @@
       "feedback_qquery": "Feedback (QQ Questionnaire)",
       "follow_us": "Follow us",
       "ignore": "Don't show this again",
-      "join_q_group": "Join Q-Group"
+      "join_q_group": "Join Q-Group",
+      "goto_new_domain": "Visit New Domain"
     },
     "content": {
       "content_1_1": "With the release of Patch 7.4, the main high-quality crafting gear for the DAWNTRAIL expansion is complete. HqHelper's mission for version 7.0 has concluded.",
       "content_1_2": "We will continue to update HqHelper's database as the game progresses, but primarily via hotfixes rather than frequent routine updates.",
       "content_1_3": "You can still contact us through the channels below to report issues, suggest features, or offer sponsorship to help improve HqHelper.",
-      "content_1_4": "Thank you for your continued support. See you in 8.0!"
+      "content_1_4": "Thank you for your continued support. See you in 8.0!",
+      "content_2_1": "This website is an archive of the “Dawntrail” expansion version of HqHelper.",
+      "content_2_2": "To use the latest version of HqHelper, please visit: hqhelper.com"
     },
     "message": {
       "ignore_confirm": "Are you sure you want to dismiss this announcement?",
       "ignored": "This announcement will no longer be displayed."
     },
     "title": {
-      "title_1": "The DAWNTRAIL era is coming to an end..."
+      "title_1": "The DAWNTRAIL era is coming to an end...",
+      "title_2": "Please consider migrating to our NEW domain."
     }
   },
   "appheader": {
