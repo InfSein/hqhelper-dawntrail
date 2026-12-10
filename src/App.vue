@@ -285,8 +285,9 @@ onMounted(async () => {
   // 处理全局页面参数
   appMode.value = route.query.mode as typeof appMode.value
   // 处理自动更新
-  await handleAutoUpdate()
+  // await handleAutoUpdate()
   // 处理彩蛋
+  /*
   const now = new Date()
   const date = now.getDate()
   const eggId = 20241225
@@ -299,6 +300,7 @@ onMounted(async () => {
     newConfig.last_triggered_egg = eggId
     store.setUserConfig(newConfig)
   }
+  */
   // 处理 UI
   updateIsMobile()
   window.addEventListener('resize', updateIsMobile)
